@@ -69,9 +69,9 @@
   "apiVersion": 15,
   "referencePromeVersion": "1.5.11.1",
   "downloadUrl": "https://raw.githubusercontent.com/Aahxq/ACR/main/Ahxq.zip",
-  "version": "4.3.16",
+  "version": "4.3.17",
   "description": "PVPACR，PrKey≥2限定",
   "sourceRepositoryUrl": "",
   "sponsorUrl": "https://ifdian.net/a/Hxq888",
-  "sha256": "fda34317b8b2b22d295f15b7581d5eb71c6c32d5d1227e71cb198101edf8128f"
+  "sha256": "4e6fc75733af9be16dd077d7979f72e708c7833970528ffc6731e4cf8dc0e0a9"
 }
